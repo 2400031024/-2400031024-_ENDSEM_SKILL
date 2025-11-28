@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "Hasmita",
+    "age": 18,
+    "course": "frontend",
+    "image": "/image.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Supriya",
+    "age": 18,
+    "course": "AI & ML",
+    "image": "/image1.jpg"
+  }
+]
